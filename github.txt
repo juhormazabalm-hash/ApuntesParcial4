@@ -1,0 +1,9 @@
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu-correo@ejemplo.com"
+
+git init
+git add .
+git commit -m "Agrego ejercicio guia sistema de playlist"
+git branch -M main
+git remote add origin "Direccion del repositorio de github aqui"
+git push -u origin main
